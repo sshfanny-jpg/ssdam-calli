@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    <!-- SEO Optimization -->
+    <title>쓰담쓰담캘리공방 | 시흥 은계 캘리그라피 & 바다유리 업사이클링 클래스</title>
+    <meta name="description" content="당신의 감정을 캘리그라피로 세상에 잇겠습니다. 시흥 은계 쓰담쓰담캘리공방에서 붓펜 수채화, 디지털 캘리그라피, 친환경 바다유리(씨글라스) 업사이클링 클래스 및 단체 출강을 만나보세요.">
+    <meta name="keywords" content="쓰담쓰담캘리공방, 시흥캘리그라피, 은계캘리그라피, 바다유리공예, 씨글라스공예, 수채화캘리그라피, 디지털캘리그라피, 캘리그라피원데이클래스, 기업출강캘리, 캘리그라피자격증">
+    
+    <!-- Open Graph (Social Sharing) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="쓰담쓰담캘리공방 - 감성을 캘리그라피로 잇다">
+    <meta property="og:description" content="시흥 은계지구에 위치한 힐링 캘리그라피 공방. 원데이 클래스, 정규 자격증반, 친환경 업사이클링 바다유리 액자 제작 및 단체 출강 전문.">
+    <meta property="og:image" content="ssdam_funding_detailpage_20p_preview.jpg">
+    <meta property="og:url" content="https://pcmap.place.naver.com/place/1449336856">
+    
+    <!-- Google Fonts pairing (Gowun Batang & Noto Sans KR) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        /* Design Tokens & Colors */
+        :root {
+            /* Background Colors */
+            --bg-white: #ffffff;
+            --bg-beige: #fbf9f6;      /* 연베이지: 따뜻하고 부드러운 감성 */
+            --bg-green-light: #f1f6f3; /* 연그린: 자연친화적인 오가닉 톤 */
+            --bg-blue-light: #f0f7f9;  /* 연블루: 세룰리언 블루 틴트 (상쾌하고 깨끗함) */
+            
+            /* Point & Accent Colors */
+            --color-primary: #3a6053;      /* 후커스그린: 깊고 짙은 숲속의 그린 */
+            --color-accent-blue: #1e7e9e;  /* 세룰리언블루: 맑고 선명한 바다빛 블루 */
+            --color-primary-dark: #2a463c; /* 후커스그린 딥 버전 */
+            
+            /* Text Colors */
+            --color-text-dark: #2c3531;    /* 차콜 블랙: 가독성이 뛰어난 소프트 블랙 */
+            --color-text-muted: #6e7c75;   /* 미디엄 그린 그레이: 설명문용 부드러운 회색 */
+            --color-text-light: #a0afa7;   /* 연한 그레이 */
+            
+            /* Typography */
+            --font-heading: 'Gowun Batang', serif;
+            --font-body: 'Noto Sans KR', sans-serif;
+            
+            /* Shadows & Transitions */
+            --shadow-soft: 0 10px 30px rgba(58, 96, 83, 0.04);
+            --shadow-medium: 0 15px 35px rgba(58, 96, 83, 0.08);
+            --shadow-hover: 0 20px 40px rgba(58, 96, 83, 0.15);
+            --transition-smooth: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        /* Basic Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--color-text-dark);
+            background-color: var(--bg-beige);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .font-handwritten {
+            font-family: var(--font-heading);
+            font-weight: 700;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+        }
+
+        /* Section Settings */
+        section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header .tag {
+            display: inline-block;
+            font-family: var(--font-heading);
+            color: var(--color-accent-blue);
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+            letter-spacing: 0.05em;
+            font-weight: 700;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 16px;
+            position: relative;
+        }
+
+        .section-header h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--color-accent-blue);
+            margin: 15px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            color: var(--color-text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        /* Buttons styling */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 500;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            border: none;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+            color: var(--bg-white);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(58, 96, 83, 0.3);
+            filter: brightness(1.1);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, var(--color-accent-blue), #186882);
+            color: var(--bg-white);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(30, 126, 158, 0.3);
+            filter: brightness(1.1);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--color-primary);
+            border: 2px solid var(--color-primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--color-primary);
+            color: var(--bg-white);
+            transform: translateY(-3px);
+        }
+
+        /* 1. Navigation Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(251, 249, 246, 0.85); /* 베이지 투명 */
+            backdrop-filter: blur(12px) saturate(180%);
+            border-bottom: 1px solid rgba(58, 96, 83, 0.08);
+            transition: var(--transition-smooth);
+        }
+
+        header.scrolled {
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-img {
+            height: 48px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            letter-spacing: -0.02em;
+            font-weight: 700;
+        }
+
+        .logo-text-fallback {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            font-weight: 700;
+            border: 1px solid var(--color-primary);
+            padding: 4px 10px;
+            border-radius: 4px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--color-text-dark);
+            position: relative;
+            padding: 8px 0;
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--color-accent-blue);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a:hover {
+            color: var(--color-accent-blue);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--color-primary);
+            cursor: pointer;
+        }
+
+        /* 2. Hero Section (상단) */
+        .hero {
+            min-height: 100vh;
+            padding-top: 150px;
+            padding-bottom: 80px;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--bg-green-light) 0%, var(--bg-beige) 50%, var(--bg-blue-light) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Background art elements */
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -200px;
+            right: -200px;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(30,126,158,0.06) 0%, rgba(255,255,255,0) 70%);
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -150px;
+            left: -150px;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(58,96,83,0.06) 0%, rgba(255,255,255,0) 70%);
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content {
+            z-index: 10;
+        }
+
+        .hero-welcome {
+            display: inline-block;
+            font-family: var(--font-heading);
+            color: var(--color-primary);
+            border-bottom: 2px solid var(--color-primary);
+            padding-bottom: 4px;
+            margin-bottom: 24px;
+            font-size: 1.2rem;
+            letter-spacing: 0.05em;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            line-height: 1.35;
+            color: var(--color-primary);
+            margin-bottom: 24px;
+            word-break: keep-all;
+        }
+
+        .hero-title span {
+            color: var(--color-accent-blue);
+        }
+
+        .hero-desc {
+            font-size: 1.15rem;
+            color: var(--color-text-muted);
+            margin-bottom: 40px;
+            max-width: 580px;
+            word-break: keep-all;
+        }
+
+        .hero-info-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+
+        .info-tag {
+            background-color: var(--bg-white);
+            border: 1px solid rgba(58, 96, 83, 0.12);
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--color-primary);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .info-tag i {
+            color: var(--color-accent-blue);
+            width: 16px;
+            height: 16px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+        }
+
+        /* Hero Right: Decorative Collage Showcase */
+        .hero-visual {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .collage-container {
+            position: relative;
+            width: 100%;
+            height: 450px;
+        }
+
+        .collage-img {
+            position: absolute;
+            border-radius: 16px;
+            box-shadow: var(--shadow-medium);
+            transition: var(--transition-smooth);
+            overflow: hidden;
+            border: 4px solid var(--bg-white);
+        }
+
+        .collage-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .collage-img:hover {
+            transform: scale(1.05) translateY(-5px);
+            z-index: 50;
+            box-shadow: var(--shadow-hover);
+        }
+
+        /* Overlapping positions */
+        .img-main {
+            width: 280px;
+            height: 340px;
+            top: 20px;
+            left: 20px;
+            z-index: 20;
+        }
+
+        .img-sub1 {
+            width: 200px;
+            height: 200px;
+            bottom: 20px;
+            right: 0;
+            z-index: 30;
+        }
+
+        .img-sub2 {
+            width: 180px;
+            height: 180px;
+            top: 0;
+            right: 30px;
+            z-index: 10;
+        }
+
+        .circle-badge {
+            position: absolute;
+            bottom: 40px;
+            left: -20px;
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background-color: var(--color-primary);
+            color: var(--bg-white);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            text-align: center;
+            z-index: 40;
+            box-shadow: var(--shadow-medium);
+            font-size: 0.9rem;
+            padding: 10px;
+            transform: rotate(-10deg);
+            border: 2px dashed rgba(255, 255, 255, 0.4);
+            animation: float 6s ease-in-out infinite alternate;
+        }
+
+        .circle-badge span {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--bg-beige);
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(-10deg); }
+            100% { transform: translateY(-10px) rotate(-10deg); }
+        }
+
+        /* 3. Representative Products/Services (대표 상품/서비스) */
+        .products {
+            background-color: var(--bg-white);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: var(--bg-beige);
+            border-radius: 20px;
+            padding: 40px 30px;
+            border: 1px solid rgba(58, 96, 83, 0.06);
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--color-primary), var(--color-accent-blue));
+            opacity: 0;
+            transition: var(--transition-smooth);
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+            background-color: var(--bg-white);
+        }
+
+        .product-card:hover::before {
+            opacity: 1;
+        }
+
+        .product-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 14px;
+            background-color: rgba(58, 96, 83, 0.08);
+            color: var(--color-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            transition: var(--transition-smooth);
+        }
+
+        .product-card:hover .product-icon {
+            background-color: var(--color-primary);
+            color: var(--bg-white);
+            transform: rotate(5deg);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            background-color: var(--bg-green-light);
+            border: 1px solid rgba(58, 96, 83, 0.15);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            color: var(--color-primary);
+            font-weight: 500;
+        }
+
+        .product-card:nth-child(2) .product-badge {
+            background-color: var(--bg-blue-light);
+            border-color: rgba(30, 126, 158, 0.15);
+            color: var(--color-accent-blue);
+        }
+
+        .product-title {
+            font-size: 1.4rem;
+            color: var(--color-primary);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+
+        .product-desc {
+            color: var(--color-text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 24px;
+            min-height: 72px;
+            word-break: keep-all;
+        }
+
+        .product-highlights {
+            margin-bottom: 30px;
+            padding-top: 16px;
+            border-top: 1px dashed rgba(58, 96, 83, 0.12);
+        }
+
+        .highlight-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.88rem;
+            color: var(--color-text-dark);
+            margin-bottom: 8px;
+        }
+
+        .highlight-item i {
+            color: var(--color-accent-blue);
+            width: 14px;
+            height: 14px;
+        }
+
+        .product-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-top: auto;
+        }
+
+        .price-label {
+            font-size: 0.85rem;
+            color: var(--color-text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .price-value {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--color-accent-blue);
+            font-family: var(--font-heading);
+        }
+
+        .price-value span {
+            font-size: 0.95rem;
+            font-weight: 400;
+            font-family: var(--font-body);
+            color: var(--color-text-muted);
+            margin-left: 2px;
+        }
+
+        /* 4. Ordering & Reservation Guide (주문 방법 / 연락처 안내) */
+        .booking {
+            background-color: var(--bg-green-light);
+        }
+
+        .booking::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 10% 20%, rgba(30,126,158,0.02) 0%, rgba(255,255,255,0) 50%);
+            pointer-events: none;
+        }
+
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            position: relative;
+            margin-top: 60px;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            top: 45px;
+            left: 10%;
+            width: 80%;
+            height: 2px;
+            background: dashed rgba(58, 96, 83, 0.15);
+            z-index: 1;
+        }
+
+        .timeline-step {
+            text-align: center;
+            position: relative;
+            z-index: 5;
+        }
+
+        .step-number {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background-color: var(--bg-white);
+            color: var(--color-primary);
+            border: 3px solid var(--color-primary);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow-medium);
+            transition: var(--transition-smooth);
+            font-family: var(--font-heading);
+        }
+
+        .timeline-step:hover .step-number {
+            transform: scale(1.1);
+            background-color: var(--color-primary);
+            color: var(--bg-white);
+            box-shadow: 0 10px 20px rgba(58, 96, 83, 0.2);
+        }
+
+        .timeline-step:nth-child(even) .step-number {
+            border-color: var(--color-accent-blue);
+            color: var(--color-accent-blue);
+        }
+
+        .timeline-step:nth-child(even):hover .step-number {
+            background-color: var(--color-accent-blue);
+            color: var(--bg-white);
+            box-shadow: 0 10px 20px rgba(30, 126, 158, 0.2);
+        }
+
+        .step-title {
+            font-size: 1.25rem;
+            color: var(--color-primary);
+            margin-bottom: 12px;
+        }
+
+        .step-desc {
+            font-size: 0.92rem;
+            color: var(--color-text-muted);
+            padding: 0 10px;
+            word-break: keep-all;
+        }
+
+        /* 5. Instagram Feed Section */
+        .instagram-sec {
+            background-color: var(--bg-white);
+        }
+
+        .instagram-wrapper {
+            background-color: var(--bg-beige);
+            border-radius: 24px;
+            padding: 40px;
+            border: 1px solid rgba(58, 96, 83, 0.08);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .insta-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .insta-profile {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .insta-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            padding: 2.5px;
+        }
+
+        .insta-avatar-inner {
+            background-color: var(--bg-white);
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            color: var(--color-primary);
+            font-size: 0.9rem;
+        }
+
+        .insta-names h4 {
+            font-family: var(--font-body);
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--color-text-dark);
+        }
+
+        .insta-names p {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+        }
+
+        /* Behold Widget Embed Area (Placeholder) */
+        .behold-container {
+            width: 100%;
+            border-radius: 16px;
+            background-color: var(--bg-white);
+            border: 2px dashed rgba(58, 96, 83, 0.15);
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+            min-height: 380px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: var(--transition-smooth);
+        }
+
+        .behold-container:hover {
+            border-color: var(--color-accent-blue);
+            background-color: rgba(30, 126, 158, 0.01);
+        }
+
+        .behold-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background-color: rgba(30, 126, 158, 0.08);
+            color: var(--color-accent-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .behold-title {
+            font-size: 1.3rem;
+            color: var(--color-primary);
+            margin-bottom: 8px;
+        }
+
+        .behold-desc {
+            font-size: 0.95rem;
+            color: var(--color-text-muted);
+            max-width: 500px;
+            margin-bottom: 24px;
+            word-break: keep-all;
+        }
+
+        .behold-code-area {
+            font-family: monospace;
+            background-color: var(--bg-beige);
+            border: 1px solid rgba(58, 96, 83, 0.12);
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            color: var(--color-text-dark);
+            max-width: 600px;
+            width: 100%;
+            user-select: all;
+            margin-top: 10px;
+        }
+
+        /* Mock Feed Grid underneath (displays before embed code is pasted) */
+        .mock-feed-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            width: 100%;
+            margin-top: 40px;
+            opacity: 0.35;
+        }
+
+        .mock-feed-item {
+            aspect-ratio: 1;
+            background-color: var(--color-text-light);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--bg-white);
+            font-size: 1.5rem;
+            transition: var(--transition-smooth);
+        }
+
+        /* 6. Bottom CTA Contact Block (하단 연락처 버튼) */
+        .cta-section {
+            background: linear-gradient(135deg, var(--bg-green-light) 0%, var(--bg-blue-light) 100%);
+            text-align: center;
+            padding: 80px 0;
+            border-top: 1px solid rgba(58, 96, 83, 0.06);
+            border-bottom: 1px solid rgba(58, 96, 83, 0.06);
+        }
+
+        .cta-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .cta-title {
+            font-size: 2.3rem;
+            color: var(--color-primary);
+            margin-bottom: 16px;
+            word-break: keep-all;
+        }
+
+        .cta-desc {
+            font-size: 1.1rem;
+            color: var(--color-text-muted);
+            margin-bottom: 40px;
+            word-break: keep-all;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .cta-btn {
+            font-size: 1.05rem;
+            padding: 16px 36px;
+        }
+
+        /* 7. Footer (하단 영역) */
+        footer {
+            background-color: #242c29;
+            color: #d1ded8;
+            padding: 80px 0 40px 0;
+            font-size: 0.9rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1.8fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        .footer-info-brand h3 {
+            font-size: 1.6rem;
+            color: var(--bg-white);
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        .footer-info-brand p {
+            color: #9cb1a7;
+            margin-bottom: 24px;
+            font-size: 0.95rem;
+        }
+
+        .footer-sns {
+            display: flex;
+            gap: 12px;
+        }
+
+        .sns-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #d1ded8;
+            transition: var(--transition-smooth);
+        }
+
+        .sns-icon:hover {
+            background-color: var(--color-accent-blue);
+            color: var(--bg-white);
+            transform: translateY(-3px);
+        }
+
+        .footer-details-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        .footer-block-title {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--bg-white);
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .footer-block-title::after {
+            content: '';
+            display: block;
+            width: 24px;
+            height: 2px;
+            background-color: var(--color-accent-blue);
+            margin-top: 8px;
+        }
+
+        .footer-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            color: #afc0b7;
+        }
+
+        .footer-list i {
+            color: var(--color-accent-blue);
+            margin-top: 4px;
+            flex-shrink: 0;
+            width: 15px;
+            height: 15px;
+        }
+
+        .footer-list a:hover {
+            color: var(--bg-white);
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #83968d;
+            font-size: 0.85rem;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        /* Mobile Responsive adjustments */
+        @media (max-width: 992px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+                text-align: center;
+            }
+
+            .hero-desc {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-info-tags {
+                justify-content: center;
+            }
+
+            .hero-actions {
+                justify-content: center;
+            }
+
+            .hero-visual {
+                margin-top: 30px;
+            }
+
+            .collage-container {
+                max-width: 450px;
+                height: 380px;
+            }
+
+            .img-main {
+                width: 240px;
+                height: 280px;
+            }
+
+            .img-sub1 {
+                width: 160px;
+                height: 160px;
+            }
+
+            .img-sub2 {
+                width: 150px;
+                height: 150px;
+            }
+
+            .timeline {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 40px;
+            }
+
+            .timeline::after {
+                display: none;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            section {
+                padding: 70px 0;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .nav-links {
+                display: none; /* Hide standard nav */
+            }
+
+            .menu-btn {
+                display: block; /* Show hamburger button */
+            }
+
+            .timeline {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .mock-feed-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-details-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* Reveal on scroll styling */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Sticky Navigation Header -->
+    <header id="site-header">
+        <div class="container nav-container">
+            <a href="#" class="logo-area" aria-label="쓰담쓰담캘리공방 홈으로">
+                <img src="logo.png" alt="쓰담쓰담캘리공방 로고" class="logo-img" onerror="this.style.display='none'; document.getElementById('logo-text-fallback').style.display='inline-block';">
+                <span id="logo-text-fallback" class="logo-text-fallback" style="display:none;">쓰담쓰담 캘리공방</span>
+                <span class="logo-text">쓰담쓰담캘리공방</span>
+            </a>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#">홈</a>
+                <a href="#products">대표 클래스</a>
+                <a href="#booking">예약 방법</a>
+                <a href="#instagram">갤러리</a>
+                <a href="#contact" class="btn btn-outline" style="padding: 8px 20px; font-size: 0.85rem;">문의하기</a>
+            </nav>
+            
+            <button class="menu-btn" aria-label="메뉴 열기" onclick="toggleMobileMenu()">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section (상단 영역) -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="hero-welcome">쓰담쓰담캘리공방</span>
+                    <h1 class="hero-title">
+                        당신의 감정을<br>
+                        <span>캘리그라피</span>로<br>
+                        세상에 잇겠습니다
+                    </h1>
+                    <p class="hero-desc">
+                        쓰담쓰담캘리공방은 바쁜 일상 속에서 오롯이 나에게 집중할 수 있는 따뜻한 쉼을 드립니다. 
+                        획 하나, 단어 하나에 온기를 담아 마음을 전하는 법을 함께 나누며, 버려지는 것들에 가치를 불어넣는 업사이클링 클래스를 지향합니다.
+                    </p>
+                    
+                    <div class="hero-info-tags">
+                        <span class="info-tag">
+                            <i data-lucide="clock"></i>
+                            10:00 - 21:00 (예약제)
+                        </span>
+                        <span class="info-tag">
+                            <i data-lucide="map-pin"></i>
+                            경기 시흥 은계중앙로
+                        </span>
+                        <span class="info-tag">
+                            <i data-lucide="leaf"></i>
+                            친환경 업사이클링 클래스
+                        </span>
+                    </div>
+                    
+                    <div class="hero-actions">
+                        <a href="http://pf.kakao.com/_xfsrYn" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i data-lucide="message-square"></i>
+                            카카오톡 상담/예약
+                        </a>
+                        <a href="#products" class="btn btn-secondary">
+                            <i data-lucide="compass"></i>
+                            클래스 둘러보기
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Right: Photo Collage -->
+                <div class="hero-visual">
+                    <div class="collage-container">
+                        <!-- Main Product Frame Mock -->
+                        <div class="collage-img img-main">
+                            <img src="ssdam_funding_detailpage_20p_preview.jpg" alt="캘리그라피 상세페이지 미리보기">
+                        </div>
+                        <!-- Sea Glass Craft Mock / Mixboard -->
+                        <div class="collage-img img-sub1">
+                            <img src="mixboard.png" alt="캘리그라피 작품 및 소품">
+                        </div>
+                        <!-- Name board Mock -->
+                        <div class="collage-img img-sub2">
+                            <img src="name.jpg" alt="수제 캘리그라피 엽서">
+                        </div>
+                        
+                        <!-- Floating Badge -->
+                        <div class="circle-badge">
+                            힐링 클래스<br>
+                            <span>1:1 맞춤</span><br>
+                            100% 예약제
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Representative Products / Services (대표 상품 / 서비스) -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">CURRICULUM</span>
+                <h2>대표 클래스 및 서비스</h2>
+                <p>기초부터 차근차근 배우는 정규 교육과정부터, 부담 없이 특별한 작품을 만드는 하루 체험까지 마음을 이어줄 다양한 클래스가 준비되어 있습니다.</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- 1. 원데이 클래스 -->
+                <div class="product-card reveal">
+                    <div>
+                        <div class="product-icon">
+                            <i data-lucide="sparkles" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <span class="product-badge">원데이</span>
+                        <h3 class="product-title">원데이 힐링 클래스</h3>
+                        <p class="product-desc">나만의 감성 글씨를 연습하고 실생활 소품에 직접 입혀보는 하루 완성 클래스입니다. 캘리 양초, 면부채, 책갈피 중 선택하여 나만의 굿즈를 만듭니다.</p>
+                        
+                        <div class="product-highlights">
+                            <div class="highlight-item"><i data-lucide="check"></i>초보자도 당일 완성 가능한 난이도</div>
+                            <div class="highlight-item"><i data-lucide="check"></i>기초 선긋기부터 문장 완성까지 가이드</div>
+                            <div class="highlight-item"><i data-lucide="check"></i>제작 재료비 일체 포함</div>
+                        </div>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price-label">수강료</span>
+                        <span class="price-value">40,000<span>원 ~</span></span>
+                    </div>
+                </div>
+
+                <!-- 2. 바다유리 업사이클링 클래스 -->
+                <div class="product-card reveal">
+                    <div>
+                        <div class="product-icon" style="background-color: rgba(30, 126, 158, 0.08); color: var(--color-accent-blue);">
+                            <i data-lucide="recycle" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <span class="product-badge">친환경</span>
+                        <h3 class="product-title">바다유리(씨글라스) 클래스</h3>
+                        <p class="product-desc">버려지는 바다 유리를 수집하여 다듬은 보석 같은 원석 위에 따뜻한 캘리그라피를 얹는 친환경 액자/소품 업사이클링 예술 강좌입니다.</p>
+                        
+                        <div class="product-highlights">
+                            <div class="highlight-item"><i data-lucide="check"></i>자연 보호와 예술이 결합된 힐링 체험</div>
+                            <div class="highlight-item"><i data-lucide="check"></i>유리 배치 및 레터링 디자인 1:1 상담</div>
+                            <div class="highlight-item"><i data-lucide="check"></i>나만의 독특한 인테리어 오브제 소장</div>
+                        </div>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price-label">수강료</span>
+                        <span class="price-value">45,000<span>원 ~</span></span>
+                    </div>
+                </div>
+
+                <!-- 3. 붓펜 수채화 캘리 자격증반 -->
+                <div class="product-card reveal">
+                    <div>
+                        <div class="product-icon">
+                            <i data-lucide="award" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <span class="product-badge">정규/자격증</span>
+                        <h3 class="product-title">붓펜수채화캘리 자격증반</h3>
+                        <p class="product-desc">붓펜 사용의 디테일한 기술과 캘리에 감성을 돋워줄 수채화 일러스트 기법을 병행하여 자격증 취득까지 연결되는 전문 커리큘럼입니다.</p>
+                        
+                        <div class="product-highlights">
+                            <div class="highlight-item"><i data-lucide="check"></i>3급(6주), 2급(10주), 1급(8주) 단계별 운영</div>
+                            <div class="highlight-item"><i data-lucide="check"></i>캘리 구도, 서체 교정, 색채 배합 맞춤 지도</div>
+                            <div class="highlight-item"><i data-lucide="check"></i>공인 자격 인증 획득으로 출강 준비 가능</div>
+                        </div>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price-label">수강료</span>
+                        <span class="price-value">200,000<span>원 ~</span></span>
+                    </div>
+                </div>
+
+                <!-- 4. 디지털 캘리그라피반 -->
+                <div class="product-card reveal">
+                    <div>
+                        <div class="product-icon">
+                            <i data-lucide="tablet" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <span class="product-badge">태블릿</span>
+                        <h3 class="product-title">디지털 캘리그라피 과정</h3>
+                        <p class="product-desc">아이패드/태블릿을 사용해 캘리그라피를 디지털 아트워크로 재창조합니다. 브러시 다루기, 레이어 레이아웃, 인쇄물용 굿즈 파일 디자인을 배웁니다.</p>
+                        
+                        <div class="product-highlights">
+                            <div class="highlight-item"><i data-lucide="check"></i>아이패드 프로크리에이트 등 기본 앱 활용</div>
+                            <div class="highlight-item"><i data-lucide="check"></i>수제 엽서, 명함, 스티커 등 실물 인쇄 및 제작</div>
+                            <div class="highlight-item"><i data-lucide="check"></i>취미 및 부업 크리에이터 준비 과정 (10주)</div>
+                        </div>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price-label">수강료</span>
+                        <span class="price-value">400,000<span>원</span></span>
+                    </div>
+                </div>
+
+                <!-- 5. 기업/단체 출강 강좌 -->
+                <div class="product-card reveal">
+                    <div>
+                        <div class="product-icon" style="background-color: rgba(30, 126, 158, 0.08); color: var(--color-accent-blue);">
+                            <i data-lucide="users" style="width: 28px; height: 28px;"></i>
+                        </div>
+                        <span class="product-badge">기관/기업</span>
+                        <h3 class="product-title">기업 출강 & 단체 강좌</h3>
+                        <p class="product-desc">기업 임직원 워크숍, 문화 회식, 학교/복지관 단체 수업을 위한 커스터마이징 힐링 프로그램입니다. 인원수와 예산에 맞게 최적화하여 진행합니다.</p>
+                        
+                        <div class="product-highlights">
+                            <div class="highlight-item"><i data-lucide="check"></i>바다유리 액자, 캘리 양초 등 맞춤 소품 조율</div>
+                            <div class="highlight-item"><i data-lucide="check"></i>강사 출강비 및 재료 패키지 맞춤 견적 제공</div>
+                            <div class="highlight-item"><i data-lucide="check"></i>스트레스 해소와 정서 교감을 돕는 힐링 강의</div>
+                        </div>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price-label">비용</span>
+                        <span class="price-value">별도문의</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Ordering & Reservation Guide (주문 방법 / 연락처 안내) -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">PROCESS</span>
+                <h2>클래스 예약 및 이용 안내</h2>
+                <p>쓰담쓰담캘리공방의 수업은 편안한 분위기를 지키기 위해 100% 클래스별 사전 예약제로 운영됩니다.</p>
+            </div>
+            
+            <div class="timeline reveal">
+                <!-- Step 1 -->
+                <div class="timeline-step">
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">상담 및 문의</h3>
+                    <p class="step-desc">카카오톡 채널 또는 유선 전화를 통해 원하시는 클래스 종류(원데이/정규/단체)와 수강 희망 날짜를 말씀해주세요.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="timeline-step">
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">일정 조율 & 결제</h3>
+                    <p class="step-desc">안내받으신 계좌(또는 스마트스토어 결제창)를 통해 예약금을 송금 또는 전액 결제하시면 예약이 최종 확정됩니다.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="timeline-step">
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">1:1 맞춤 수업</h3>
+                    <p class="step-desc">예약된 시간에 공방을 방문하여 편안한 음악과 차가 흐르는 가운데 강사의 1:1 맞춤 지도 하에 집중 힐링 수업을 진행합니다.</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="timeline-step">
+                    <div class="step-number">04</div>
+                    <h3 class="step-title">작품 완성 및 포장</h3>
+                    <p class="step-desc">직접 만든 소중하고 온기 가득한 완성품을 정성 어린 선물 포장 패키지에 담아 마음 가득히 돌아가실 수 있도록 준비해 드립니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Instagram Feed (Behold 임베드 자리) -->
+    <section class="instagram-sec" id="instagram">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="tag">GALLERY</span>
+                <h2>인스타그램 피드</h2>
+                <p>@seunghee_calli 계정에서 피어나는 다채로운 캘리그라피 작품들과 생생한 공방 클래스 일상을 한 눈에 감상해 보세요.</p>
+            </div>
+            
+            <div class="instagram-wrapper reveal">
+                <div class="insta-header">
+                    <div class="insta-profile">
+                        <div class="insta-avatar">
+                            <div class="insta-avatar-inner">쓰담</div>
+                        </div>
+                        <div class="insta-names">
+                            <h4>seunghee_calli</h4>
+                            <p>쓰담쓰담캘리공방 • 인스타그램</p>
+                        </div>
+                    </div>
+                    <a href="https://www.instagram.com/seunghee_calli" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding: 10px 20px; font-size: 0.9rem;">
+                        <i data-lucide="instagram"></i>
+                        팔로우하기
+                    </a>
+                </div>
+                
+                <!-- Behold Instagram Widget Embed Code Area -->
+                <div class="behold-container">
+                    <div class="behold-icon">
+                        <i data-lucide="instagram" style="width: 32px; height: 32px;"></i>
+                    </div>
+                    <h3 class="behold-title">인스타그램 위젯 연동 공간 (Behold)</h3>
+                    <p class="behold-desc">
+                        이 영역은 Behold 인스타그램 위젯 스크립트 코드 자리입니다. 
+                        Behold에서 발급받은 <code>&lt;script&gt;</code> 또는 <code>&lt;iframe&gt;</code> 임베드 코드를 아래 주석 표시가 된 HTML 파일 소스 코드 내부에 복사해서 넣으시면 실시간 피드가 표시됩니다.
+                    </p>
+                    
+                    <!-- Code location hint for user -->
+                    <div class="behold-code-area">
+                        &lt;!-- index.html 파일의 class="behold-container" 내부를 지우고 Behold 임베드 스크립트를 여기에 붙여넣으세요 --&gt;
+                    </div>
+                    
+                    <!-- Visual mock layout of grid underneath to maintain premium look before embed -->
+                    <div class="mock-feed-grid">
+                        <div class="mock-feed-item"><i data-lucide="image"></i></div>
+                        <div class="mock-feed-item"><i data-lucide="image"></i></div>
+                        <div class="mock-feed-item"><i data-lucide="image"></i></div>
+                        <div class="mock-feed-item"><i data-lucide="image"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Bottom CTA (하단 연락처 버튼 영역) -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <div class="cta-content reveal">
+                <h2 class="cta-title">마음의 위로가 필요할 때,<br>손끝으로 이야기를 전하세요</h2>
+                <p class="cta-desc">클래스 상담, 원데이 단체 워크숍 출강 견적 문의 등 사소한 질문이라도 정성껏 친절하게 답변드리겠습니다.</p>
+                <div class="cta-buttons">
+                    <a href="http://pf.kakao.com/_xfsrYn" target="_blank" rel="noopener noreferrer" class="btn btn-primary cta-btn">
+                        <i data-lucide="message-square"></i>
+                        카카오톡 실시간 상담하기
+                    </a>
+                    <a href="tel:010-4378-0429" class="btn btn-secondary cta-btn">
+                        <i data-lucide="phone"></i>
+                        010-4378-0429 전화하기
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Footer (가게 정보 및 법적 고지) -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info-brand">
+                    <h3>쓰담쓰담캘리공방</h3>
+                    <p>"당신의 감정을 캘리그라피로 세상에 잇겠습니다"</p>
+                    <div class="footer-sns">
+                        <a href="https://www.instagram.com/seunghee_calli" target="_blank" rel="noopener noreferrer" class="sns-icon" aria-label="인스타그램 바로가기">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="http://pf.kakao.com/_xfsrYn" target="_blank" rel="noopener noreferrer" class="sns-icon" aria-label="카카오톡 바로가기">
+                            <i data-lucide="message-square"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-details-grid">
+                    <div>
+                        <h4 class="footer-block-title">공방 안내</h4>
+                        <ul class="footer-list">
+                            <li>
+                                <i data-lucide="map-pin"></i>
+                                <span>경기 시흥시 은계중앙로 140 네이처포레 1101동 1001호</span>
+                            </li>
+                            <li>
+                                <i data-lucide="clock"></i>
+                                <span>운영시간: 오전 10:00 - 오후 21:00 (100% 클래스 예약제)</span>
+                            </li>
+                            <li>
+                                <i data-lucide="user"></i>
+                                <span>대표 및 메인 강사: 조승희</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="footer-block-title">문의 및 연동 채널</h4>
+                        <ul class="footer-list">
+                            <li>
+                                <i data-lucide="phone"></i>
+                                <span>대표 번호: <a href="tel:010-4378-0429">010-4378-0429</a></span>
+                            </li>
+                            <li>
+                                <i data-lucide="phone-call"></i>
+                                <span>공방 전화: <a href="tel:0507-1437-0429">0507-1437-0429</a> (안심번호)</span>
+                            </li>
+                            <li>
+                                <i data-lucide="link"></i>
+                                <span>카카오톡 채널: <a href="http://pf.kakao.com/_xfsrYn" target="_blank" rel="noopener noreferrer">@쓰담쓰담캘리공방</a></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 쓰담쓰담캘리공방. All rights reserved. Designed for Calligraphy & Upcycling Workshops.</p>
+                <p>사업자 등록정보 및 기타 문의는 상기 연락처를 확인바랍니다.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Navigation Menu Script and Scroll-reveal Effect -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Sticky Header scroll styling
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('site-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('nav-links');
+            const menuIcon = document.getElementById('menu-icon');
+            
+            if (navLinks.style.display === 'flex') {
+                navLinks.style.display = 'none';
+                menuIcon.setAttribute('data-lucide', 'menu');
+            } else {
+                navLinks.style.display = 'flex';
+                navLinks.style.flexDirection = 'column';
+                navLinks.style.position = 'absolute';
+                navLinks.style.top = '80px';
+                navLinks.style.left = '0';
+                navLinks.style.width = '100%';
+                navLinks.style.backgroundColor = '#fff';
+                navLinks.style.padding = '20px';
+                navLinks.style.boxShadow = '0 10px 20px rgba(0,0,0,0.1)';
+                navLinks.style.gap = '20px';
+                menuIcon.setAttribute('data-lucide', 'x');
+            }
+            lucide.createIcons();
+        }
+
+        // Scroll reveal animation trigger
+        function revealElements() {
+            const reveals = document.querySelectorAll('.reveal');
+            for (let i = 0; i < reveals.length; i++) {
+                const windowHeight = window.innerHeight;
+                const elementTop = reveals[i].getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add('active');
+                }
+            }
+        }
+        
+        window.addEventListener('scroll', revealElements);
+        // Run once on load to show elements already in viewport
+        window.addEventListener('DOMContentLoaded', revealElements);
+    </script>
+</body>
+</html>

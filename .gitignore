@@ -1,0 +1,56 @@
+# 네이버 플레이스 저장 파일들 제외
+*.다운로드
+*.html.다운로드
+saved_resource*
+gnb_utf8.nhn
+spi_layer.css
+vendor-*.css
+gfa_native_basic*.css
+
+# 네이버 맵 관련 JS 번들 파일들 제외
+place.*.js
+pcmap.*.js
+maps3*.js
+nil.js.*
+nlog.js.*
+ntm_*.js.*
+splugin.js.*
+index-*.js.*
+clickcrD.js.*
+gfp-*.js.*
+glad-admute.js.*
+ncaptcha-api*.js.*
+synchronizer.js.*
+wcslog.js.*
+require-*.js.*
+smoothscroll.*.js.*
+es2017*.js.*
+standard_property*.js.*
+native_multibody*.js.*
+d26673c*.js.*
+ad.js.*
+
+# 큰 카카오톡 이미지들 제외 (용량 절약, 필요 시 추가 가능)
+KakaoTalk_20260625_211329029_0*.jpg
+KakaoTalk_20260625_211329029_1*.jpg
+KakaoTalk_20260625_211329029_2*.jpg
+
+# 기타 대용량 파일 제외
+canva
+canva.zip
+canva_unzipped/
+ssdam_funding_detailpage_20p.zip
+ssdam_funding_detailpage_20p_unzipped/
+detailpage 1.pdf
+seaglass class page.pdf
+ssdam_funding_detailpage_20p_warm.pdf
+1449336856.html
+list.html
+iframe*.html
+
+# 아이콘 및 기타 소형 파일
+1001482@1x.png
+promo_npay_2309.png
+new-naver-logo-normal.png
+법정__342x228_16957077747454273852759590847309.jpg
+mixboard_1.png
